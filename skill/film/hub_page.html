@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- blender-short LIVE PREVIEW for VideoHub (user 2026-12-04: "videohub preview ... so i can add notes there with no render").
+     Plays the viewport grabs in frames/fNNNN.png (film frame numbers, 30 fps) under audio/mix.wav. frames.json = {"fps","frames","w","h"}.
+     Copied by skill/film/hub_frames.py; a frame not grabbed yet shows grey with its number. -->
+<html><head><meta charset="utf-8"><title>blender-short live</title>
+<style>html,body{margin:0;background:#111}canvas{display:block;max-height:100vh;margin:auto}</style></head>
+<body><canvas id="c"></canvas>
+<script>
+(async () => {
+  const M = await (await fetch("frames.json", {cache: "no-store"})).json();
+  const c = document.getElementById("c"); c.width = M.w; c.height = M.h; const g = c.getContext("2d");
+  const imgs = new Array(M.frames);
+  await Promise.all(M.have.map(n => new Promise(r => { const im = new Image(); im.onload = () => { imgs[n] = im; r(); }; im.onerror = r; im.src = `frames/f${String(n).padStart(4, "0")}.png?v=${M.stamp}`; })));
+  window.VH_SCENES = M.scenes || [];
+  window.renderOut = t => {
+    const n = Math.max(0, Math.min(M.frames - 1, Math.round(t * M.fps)));
+    const im = imgs[n];
+    if (im) g.drawImage(im, 0, 0, M.w, M.h);
+    else { g.fillStyle = "#444"; g.fillRect(0, 0, M.w, M.h); g.fillStyle = "#ddd"; g.font = "28px sans-serif"; g.fillText(`frame ${n}: not built yet`, 30, 60); }
+  };
+  window.renderOut(0); window.READY = true;
+})();
+</script></body></html>

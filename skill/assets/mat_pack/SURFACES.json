@@ -1,0 +1,164 @@
+{
+ "wood_raw": {
+  "tex": "dark_wood",
+  "colour": "#9a6a3e",
+  "grain": 1.5,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.85,
+   "var": 0.06,
+   "tile": 0.7,
+   "bump": 0.3
+  }
+ },
+ "wood_painted": {
+  "tex": "distressed_painted_planks",
+  "colour": "#5f6e3a",
+  "grain": 1.2,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.85,
+   "var": 0.05,
+   "tile": 1.0,
+   "bump": 0.3,
+   "rot": true
+  }
+ },
+ "planks_old": {
+  "tex": "weathered_planks",
+  "colour": "#8f7656",
+  "grain": 1.3,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.9,
+   "var": 0.08,
+   "tile": 1.4,
+   "bump": 0.3
+  }
+ },
+ "iron_gun": {
+  "colour": "#3b4452",
+  "mat": {
+   "rough": 0.6,
+   "spec": 0.35,
+   "var": 0.08,
+   "ao": 0.6
+  }
+ },
+ "brass": {
+  "colour": "#c8a040",
+  "mat": {
+   "rough": 0.4,
+   "metal": 1.0,
+   "var": 0.1,
+   "ao": 1.0
+  }
+ },
+ "tin": {
+  "tex": "metal_plate_02",
+  "colour": "#a9b2b8",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.55,
+   "spec": 0.4,
+   "var": 0.06,
+   "tile": 0.8,
+   "bump": 0.15
+  }
+ },
+ "leather": {
+  "colour": "#6e3f22",
+  "mat": {
+   "rough": 0.7,
+   "spec": 0.3,
+   "var": 0.12,
+   "ao": 0.5,
+   "grain": "Z"
+  }
+ },
+ "canvas": {
+  "tex": "rough_linen",
+  "colour": "#b9a676",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.95,
+   "var": 0.1,
+   "tile": 0.5,
+   "bump": 0.35
+  }
+ },
+ "sandbag": {
+  "tex": "rough_linen",
+  "colour": "#c4ad80",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.95,
+   "var": 0.12,
+   "ao": 0.45,
+   "tile": 0.4,
+   "bump": 0.35
+  }
+ },
+ "mud": {
+  "tex": "coast_sand_01",
+  "colour": "#6b4f36",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.95,
+   "spec": 0.05,
+   "var": 0.12,
+   "ao": 0.4,
+   "tile": 1.5,
+   "bump": 0.35
+  }
+ },
+ "dirt": {
+  "tex": "coast_sand_01",
+  "colour": "#a3825e",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.95,
+   "spec": 0.05,
+   "var": 0.08,
+   "ao": 0.4,
+   "tile": 2.0,
+   "bump": 0.3
+  }
+ },
+ "grass_ground": {
+  "tex": "leafy_grass",
+  "colour": "#5f8a33",
+  "grain": 1.0,
+  "paint": 1.0,
+  "mat": {
+   "rough": 0.95,
+   "spec": 0.05,
+   "var": 0.16,
+   "ao": 0.5,
+   "tile": 2.0,
+   "bump": 0.2
+  }
+ },
+ "stone": {
+  "colour": "#8f8678",
+  "mat": {
+   "rough": 0.9,
+   "var": 0.16,
+   "ao": 0.5,
+   "grime": 0.2
+  }
+ },
+ "rope": {
+  "colour": "#b49a6a",
+  "mat": {
+   "rough": 0.95,
+   "var": 0.1,
+   "grain": "Z"
+  }
+ }
+}

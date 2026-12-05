@@ -1,0 +1,43 @@
+{
+ "_why": "Props get DRAWN versions (parts.toon: 2-3 flat tones, one streak, own colours) + a shell line in a dark shade of their own colour (blender-cartoon-look 2d). SURFACES.json = the painted versions for big surfaces (ground, walls, crates, decks).",
+ "iron": {
+  "lit": "#6c7a8e",
+  "mid": "#4b5666",
+  "shade": "#2c333e",
+  "streak": "#b8c6d8",
+  "line": "#161a20"
+ },
+ "wood": {
+  "lit": "#b97a44",
+  "mid": "#925b30",
+  "shade": "#5c341b",
+  "line": "#2a160a"
+ },
+ "brass": {
+  "lit": "#f6cc66",
+  "mid": "#c9973a",
+  "shade": "#8a5a1a",
+  "streak": "#fff1c4",
+  "line": "#3e2808"
+ },
+ "tin": {
+  "lit": "#dde5ea",
+  "mid": "#aab7c1",
+  "shade": "#7d8b97",
+  "streak": "#ffffff",
+  "line": "#2e363e"
+ },
+ "leather": {
+  "lit": "#9a5c32",
+  "mid": "#7a4424",
+  "shade": "#4a2814",
+  "streak": "#d9a070",
+  "line": "#20100a"
+ },
+ "canvas": {
+  "lit": "#dcc996",
+  "mid": "#bfa977",
+  "shade": "#8e7a52",
+  "line": "#3e3420"
+ }
+}

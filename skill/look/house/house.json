@@ -1,0 +1,62 @@
+{
+ "brass": {
+  "stats": {
+   "hex": "#d29c50",
+   "hue": 35.31135559082031,
+   "sat": 0.615652859210968,
+   "val": 0.8243237733840942,
+   "contrast": 0.4368102252483368,
+   "crisp": 0.005677856970578432
+  },
+  "recipe": "cl_lib.toon_metal(mat, \"#ffc766\") (BANDS_BRASS, rough 0.16, rim #fff1c4, floor 0.35); sniper round r10, approved 2026-11-20",
+  "features": [
+   "thin cream rim around the silhouette",
+   "dark line just inside it",
+   "hard vertical bands: bright left of centre, darker amber right of centre, darker edges",
+   "a few tiny white glints",
+   "smooth rounded blobs (snow/dust) where things stick",
+   "darker orange band where the shape turns (shoulder) - still weak in r10"
+  ],
+  "source": "cartoon-short\\out\\look_sniper\\r10\\fin\\f0001.png box 457,551,553,1061 rows 0.5,0.95"
+ },
+ "copper": {
+  "stats": {
+   "hex": "#b66a47",
+   "hue": 18.720857620239258,
+   "sat": 0.6053013801574707,
+   "val": 0.7142047882080078,
+   "contrast": 0.41000625491142273,
+   "crisp": 0.014523365534842014
+  },
+  "recipe": "cl_lib.toon_metal(mat, \"#f09470\", BANDS_SOFT, rough=0.22, rim_hex=\"#ffdcc8\", floor=1.6); sniper round tip r10, approved 2026-11-20",
+  "features": [
+   "thin pink-cream rim",
+   "dark line inside it",
+   "pale pink streak left of centre, darker right side",
+   "1-2 tiny glints",
+   "reads copper, never brown"
+  ],
+  "source": "cartoon-short\\out\\look_sniper\\r10\\fin\\f0001.png box 457,551,553,1061 rows 0.04,0.30"
+ },
+ "drawn_gold": {
+  "stats": {
+   "hex": "#d7a43f",
+   "hue": 40.03822708129883,
+   "sat": 0.706754207611084,
+   "val": 0.8446502089500427,
+   "contrast": 0.7074784636497498,
+   "crisp": 0.0028366846963763237
+  },
+  "recipe": "blender-short parts.toon('drawn_gold', '#f9cf58', '#a9721f', mid='#dea53a', streak='#fff6cc', split=-0.35, split2=0.25, tight=0.992, to_light=(0.8,-0.35,0.5)) + parts.shell(parts, '#491503', thick=0.007); lathe 56 sides, parts.crisp(40); Bell test round 9, approved 2026-11-23",
+  "features": [
+   "round, three flat tones with hard borders (lit right, dark left)",
+   "pale streak down the body",
+   "shoulder ring, two lip rings, two cut lines round the waist in darker gold",
+   "dark brown line 2.3 % of the bell's width",
+   "one small four-point glint",
+   "clapper under the lip",
+   "real shadow on the dark boards behind"
+  ],
+  "source": "blender-short\\films\\belltest\\out\\world\\s11_part_f010.png box 150,170,360,385 rows 0.05,0.95"
+ }
+}

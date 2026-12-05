@@ -1,0 +1,104 @@
+{
+ "clear": {
+  "luma": 0.481,
+  "p10": 0.301,
+  "sat": 0.473,
+  "hi_chroma": 0.246,
+  "edge": 0.686,
+  "sharp": 0.069,
+  "shade_hue": 196.667,
+  "lit_hue": 167.667,
+  "cell_spread": 0.084,
+  "frames": [
+   "cart_003.0",
+   "roller_047.7",
+   "spear_019.6"
+  ]
+ },
+ "broken": {
+  "luma": 0.485,
+  "p10": 0.223,
+  "sat": 0.397,
+  "hi_chroma": 0.219,
+  "edge": 0.678,
+  "sharp": 0.045,
+  "shade_hue": 242.667,
+  "lit_hue": 214.333,
+  "cell_spread": 0.111,
+  "frames": [
+   "roller_062.2",
+   "cart_003.0",
+   "spear_019.6"
+  ]
+ },
+ "overcast": {
+  "luma": 0.474,
+  "p10": 0.236,
+  "sat": 0.282,
+  "hi_chroma": 0.126,
+  "edge": 0.987,
+  "sharp": 0.073,
+  "shade_hue": 156.75,
+  "lit_hue": 46.25,
+  "cell_spread": 0.111,
+  "frames": [
+   "train_021.5",
+   "train_029.3",
+   "train_036.5",
+   "sniper_004.7"
+  ]
+ },
+ "golden": {
+  "luma": 0.443,
+  "p10": 0.157,
+  "sat": 0.381,
+  "hi_chroma": 0.214,
+  "edge": 0.845,
+  "sharp": 0.106,
+  "shade_hue": 261.25,
+  "lit_hue": 156.5,
+  "cell_spread": 0.145,
+  "frames": [
+   "draw_027.1",
+   "rails_052.1",
+   "cart_037.7",
+   "cart_027.7"
+  ]
+ },
+ "evening": {
+  "luma": 0.453,
+  "p10": 0.18,
+  "sat": 0.515,
+  "hi_chroma": 0.357,
+  "edge": 0.541,
+  "sharp": 0.069,
+  "shade_hue": 279.0,
+  "lit_hue": 78.4,
+  "cell_spread": 0.153,
+  "frames": [
+   "cannon_035.8",
+   "jar_031.0",
+   "horse_053.7",
+   "bell_054.4",
+   "drivers_020.4"
+  ]
+ },
+ "night": {
+  "luma": 0.322,
+  "p10": 0.137,
+  "sat": 0.475,
+  "hi_chroma": 0.207,
+  "edge": 0.645,
+  "sharp": 0.088,
+  "shade_hue": 230.8,
+  "lit_hue": 253.4,
+  "cell_spread": 0.092,
+  "frames": [
+   "spear_027.0",
+   "roller_017.1",
+   "sniper_037.7",
+   "jar_044.6",
+   "samurai_003.0"
+  ]
+ }
+}

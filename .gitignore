@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+films/
+out/
+out_R/
+ours/
+diag_world/
+skill/world/hdri/
+skill/assets/tex_pack/dom.html
+*.mp4
+*.wav
+*.jpg
