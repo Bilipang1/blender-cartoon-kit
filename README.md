@@ -1,8 +1,30 @@
 # blender-cartoon-kit
 
+![Blender 5.3](https://img.shields.io/badge/Blender-5.3-orange?logo=blender&logoColor=white)
+![Python](https://img.shields.io/badge/Python-bpy-blue?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
 Python tools for making short cartoon films in **Blender 5.3**: flat, ink-lined cartoon characters standing in a
 painted 3D world. Everything is built from code: people, props, terrain, light, camera moves and the film itself, so
 a whole short can be planned, blocked and rendered from scripts (by hand or by an AI coding agent).
+
+![Characters and props from the kit](docs/hero.jpg)
+
+## See it
+
+**Characters that act.** Flat cartoon people with ink outlines, built and posed from code: point, wave, laugh, walk.
+
+![Four characters acting](docs/cast_moves.gif)
+
+![The cast sheet](docs/cast.jpg)
+
+**27 props, each built to real size**, painted with the kit's own textures.
+
+![Every prop in the pack](docs/props.jpg)
+
+**Terrain through the seasons.** The same valley in spring, summer, autumn and winter, from one script.
+
+![The same valley in four seasons](docs/seasons.jpg)
 
 ## What's inside
 

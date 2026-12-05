@@ -12,3 +12,4 @@ skill/assets/tex_pack/dom.html
 *.mp4
 *.wav
 *.jpg
+!docs/*.jpg
