@@ -44,7 +44,8 @@ AH, HW, ZH0, ZH1, HD = -0.97, 0.33, 0.2, 1.38, 0.58     # the hollow: facing ang
 AS = AH + 2.6                               # the slumped side (a bulge low down, the stack settled that way)
 LEAN = Vector((0.22, 0.1, 0.0))            # the top sits off centre (built by hand, settled)
 NA, NZ = 140, 64
-CAP = ("#c9b176", "#a08650", "#66502e")      # weathered greyer gold: v1 #e9c46c read candy yellow; SIDE = ("#bfae84", "#928260", "#57493a"); FRESH = ("#d4b468", "#ac8a44", "#6a5026")
+CAP = ("#c9b176", "#a08650", "#66502e")      # weathered greyer gold: v1 #e9c46c read candy yellow
+SIDE = ("#bfae84", "#928260", "#57493a"); FRESH = ("#d4b468", "#ac8a44", "#6a5026")
 LOOSE = ("#cdb070", "#9f8449", "#5f4b2c"); ROPE = ("#b9a066", "#8d7646", "#56452a"); SHEAF = ("#cfb57a", "#a78a52", "#6c5430")
 GREY, DAMP, LINE, LINE_S = "#a49c88", "#4c3f2b", "#2f2615", "#3a2e18"
 STRAWS = dict(      # root, tip (screen hex) of the drawn strands

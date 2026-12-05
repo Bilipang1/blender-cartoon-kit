@@ -51,11 +51,13 @@ FY = 0.045                               # folded: pole centre across
 BZ = PZ - 0.07                           # traverse pivot height
 SAG = 0.055
 SP = 0.08                                # lacing spacing
-CANVAS = ("#ab9d77", "#887b57", "#5c5139"); HEM = ("#978862", "#766a4a", "#4f4631")      # used, faded: v1 #c4b27f read as clean plastic; MUD = "#6b5434"
+CANVAS = ("#ab9d77", "#887b57", "#5c5139"); HEM = ("#978862", "#766a4a", "#4f4631")      # used, faded: v1 #c4b27f read as clean plastic
+MUD = "#6b5434"
 STAIN = ("#7a5236", "#664430", "#4a3222"); FRINGE = ("#97805a", "#7a6548", "#55462f")      # old blood gone rust-brown, mid-dark (the near-black #5a3a2a blob read as a HOLE) + a lighter dried tide-mark fringe
 WOOD = ("#8e6c4c", "#6d5239", "#463425"); GRIP = ("#ab9070", "#8a7154", "#5c4a36")      # duller: v1 #a7774a orange, #d6b98a bare-new grips
 IRON = ("#5d5f5c", "#454744", "#2b2c2b"); RUST = "#8a5a34"
-CORD = ("#ab9d7a", "#8a7d5e", "#5c5240")      # duller: v1 #cdbd94 bright new; STRAP = ("#8a5a34", "#6b4426", "#45301c")
+CORD = ("#ab9d7a", "#8a7d5e", "#5c5240")      # duller: v1 #cdbd94 bright new
+STRAP = ("#8a5a34", "#6b4426", "#45301c")
 BLANKET = ("#77736a", "#5b5850", "#3e3c38"); STRIPE = ("#4a4038", "#3a322c", "#28221e")      # = bunk.py
 L_CANVAS, L_WOOD, L_IRON, L_CORD, L_BLANKET = "#3a3020", "#2e2015", "#262826", "#4a4030", "#2a2a2a"
 

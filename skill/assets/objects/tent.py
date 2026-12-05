@@ -52,7 +52,8 @@ RP = 3.55                                       # peg ring radius
 A0 = -math.pi / 2                               # the door faces -y
 DOOR_W, DOOR_TOP = 0.42, 1.85                   # door half-width at the foot, door top height
 NA, NH = 160, 30                                # cone grid: around, up
-CANVAS = ("#d2c39a", "#ad9d76", "#75684c"); SEAM = ("#c0b088", "#9b8b66", "#675a43")      # lit = target #d8c9a0 after grain; grain + grime carry the wear; INSIDE = ("#5e5038", "#4a3f2b", "#332a1c")
+CANVAS = ("#d2c39a", "#ad9d76", "#75684c"); SEAM = ("#c0b088", "#9b8b66", "#675a43")      # lit = target #d8c9a0 after grain; grain + grime carry the wear
+INSIDE = ("#5e5038", "#4a3f2b", "#332a1c")
 STAIN, DAMP, MUD, GRIME = "#958660", "#6b5638", "#4e3b28", "#7d6e52"
 ROPE = ("#cdb98f", "#a8946c", "#6f5f43"); WOOD = ("#a08660", "#7d6646", "#4d3d29"); TIE = ("#6e5a3c", "#574631", "#3a2e1f")
 LINE, LINE_R, LINE_W = "#2e2618", "#3a3020", "#2b2116"

@@ -10,6 +10,18 @@ a whole short can be planned, blocked and rendered from scripts (by hand or by a
 
 ![Characters and props from the kit](docs/hero.jpg)
 
+## Install as a Blender add-on
+
+1. Download `cartoon_kit-0.2.0.zip` from the [Releases](https://github.com/Bilipang1/blender-cartoon-kit/releases) page.
+2. In Blender 5.3: **Edit → Preferences → Get Extensions**, open the **⌄** menu at the top right, choose
+   **Install from Disk…** and pick the zip. (Dragging the zip into the Blender window works too.)
+3. In the 3D Viewport press **N** and open the **Cartoon Kit** tab.
+
+- **Build Prop** builds the chosen prop (27 of them) in your scene.
+- **Build Character Library** draws every character into `library.blend` in a background Blender (about 20 seconds).
+
+Windows only for now: some props paint their lettering with Windows fonts.
+
 ## See it
 
 **Characters that act.** Flat cartoon people with ink outlines, built and posed from code: point, wave, laugh, walk.
@@ -44,8 +56,9 @@ a whole short can be planned, blocked and rendered from scripts (by hand or by a
 ## Needs
 
 - **Blender 5.3** (Windows paths are the defaults; set `BLENDER` to your blender executable elsewhere)
-- **Pillow** inside Blender's Python, for painted signs and stencils:
-  `"<blender folder>\5.3\python\bin\python.exe" -m pip install pillow`
+- Optional: **Python with Pillow** on your PATH (`pip install pillow`) for the character picture sheets
+  (`CAST.jpg`) and to repaint the stencil labels (`python skill/assets/objects/shell.py`). The add-on and every prop
+  work without it.
 - Optional: `faster-whisper` and `ffmpeg` for `film/new_film.py` (word timings from a voice-over)
 - Some props paint lettering with Windows fonts (Stencil, Arial Bold, Times Bold); on other systems change the `FONT`
   lines at the top of those files.
@@ -65,7 +78,7 @@ blender -b --factory-startup --python-expr "import sys,os; r=os.getcwd(); [sys.p
 That builds a stack of ammo crates. Every prop module has a `demo()` like that. In an open Blender,
 `skill/assets/objects/show.py` (with `OBJ = "crate"` set) builds one prop in a small lit test scene.
 
-Build the character library (about a minute):
+Build the character library (about 20 seconds):
 
 ```powershell
 blender -b --factory-startup --python skill/characters/cast.py -- build

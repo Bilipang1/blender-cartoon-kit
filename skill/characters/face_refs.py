@@ -11,12 +11,13 @@ next to the reference frame and compare them side by side").
 A row of REFS: face -> (a word of the video's name, the frame, a point on that head). All from the fixed reference set.
 """
 import os, sys
-import cv2, numpy as np
-from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.append(os.path.join(HERE, "..", "board"))
-from acting_measure import video, head_fill
+if sys.argv[1:2] != ["label"]:      # `label` (the cast sheets) needs only Pillow; the rest measures reference videos
+    import cv2, numpy as np
+    from scipy import ndimage
+    sys.path.append(os.path.join(HERE, "..", "board"))
+    from acting_measure import video, head_fill
 
 REFS = {
     "calm":     ("horse", 225, (677, 560)),

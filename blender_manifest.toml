@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "cartoon_kit"
+version = "0.2.0"
+name = "Cartoon Kit"
+tagline = "Cartoon characters, props and worlds built from code"
+maintainer = "Bilipang1"
+type = "add-on"
+website = "https://github.com/Bilipang1/blender-cartoon-kit"
+tags = ["Add Mesh", "Animation", "Object"]
+
+blender_version_min = "5.3.0"
+platforms = ["windows-x64"]      # some props load Windows fonts for their lettering
+
+license = ["SPDX:MIT"]
+copyright = ["2026 blender-cartoon-kit contributors"]
+
+[permissions]
+files = "Save the character library inside the kit folder"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/.gitignore", "/docs/", "/dist/", "/films/", "*.zip", "*.blend1"]

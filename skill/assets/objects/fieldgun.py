@@ -60,7 +60,8 @@ WHEEL = ("#5f584b", "#4b453b", "#39342c")      # weathered grey-brown wood: #787
 IRON = ("#504f4b", "#42413e", "#343331")      # v1 #5a5d60 read clean blue-grey
 WORN = ("#6c6a64", "#57554f", "#3e3d39")      # v1 #b5b3a8 read white plastic on the handwheels
 BRASS = ("#a98d55", "#82693f", "#4f402a")      # tarnished; v1 #e6b84e = candy
-RIVET = ("#75765e", "#55574a", "#383a2e")      # lit catch on the dome: #595b46 sank into the shield; RUST, GRIME = "#6a3d22", "#2e2a1e"
+RIVET = ("#75765e", "#55574a", "#383a2e")      # lit catch on the dome: #595b46 sank into the shield
+RUST, GRIME = "#6a3d22", "#2e2a1e"
 MUDL = ("#6a5036", "#523d29", "#38291b"); L_MUD = "#24190f"
 WOOD = ("#8f5d38", "#6f4529", "#472a1a")
 DARK = ("#2c2d24", "#25261e", "#1e1f19")      # v1 shade #141510 hit pure black in the bore
