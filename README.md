@@ -31,7 +31,7 @@ a whole short can be planned, blocked and rendered from scripts (by hand or by a
 | Folder | What it does |
 |---|---|
 | `skill/characters/` | The cast: flat cartoon people with ink outlines (`cast.py`), a motion library (`motions.py`, `moves.py`), arm and leg IK (`ik.py`, `ik_legs.py`), lip sync from word timings (`voice.py`), hats, hands, faces |
-| `skill/camera/` | Named camera moves and shot types (`cam_moves.py`, `cam_shots.py`), route and framing checks |
+| `skill/camera/` | Named camera moves and shot types (`cam_moves.py`, `cam_shots.py`), a check that each move runs smoothly (`route_check.py`) |
 | `skill/stage/` | Puts actors on their marks, facing whoever they talk to |
 | `skill/world/` | Painted surfaces with drawn lines (`parts.py`), sign and texture painting, the look pass |
 | `skill/assets/objects/` | 27 procedural props (crate, well, cart, fence, lantern, tent, telephone, field gun…), each built to real size |
